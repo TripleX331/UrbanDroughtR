@@ -4,6 +4,8 @@
 
 从站点 CSV / NetCDF 月降水数据出发，完成缺测处理、按日历月 Gamma 拟合的多尺度 SPI、干旱频率与事件统计、Mann-Kendall / Sen / Pettitt 检验、城市与周边区域对比，并输出统一风格的 300 dpi PNG 与矢量 PDF 图件。
 
+> **在线 Shiny 应用**：[打开 UrbanDroughtR](https://01a2b25a-5639-c029-33f0-8551156b49a9.share.connect.posit.cloud/)
+>
 > **完整项目报告（30 页）**：[Word 版](docs/UrbanDroughtR_项目报告.docx) ｜ [PDF 版](docs/UrbanDroughtR_项目报告.pdf)
 >
 > **演示数据说明**：仓库中的 `data/raw/*` 是为演示流程生成的**合成数据**，不是真实观测。`CITY_01` 等站点、`Demo City` 边界和网格场均为模拟结果。用于论文或报告时，请替换为真实数据并重新运行。
@@ -34,6 +36,7 @@
 UrbanDroughtR/
 ├── app.R                               # 可选 Shiny 浏览器
 ├── run_demo.R                           # 一键运行站点 + 格点演示
+├── manifest.json                        # Shiny 部署依赖清单
 ├── UrbanDroughtR.Rproj
 ├── README.md
 ├── R/
@@ -57,7 +60,8 @@ UrbanDroughtR/
 ├── scripts/
 │   ├── generate_demo_data.R             # 复现合成演示数据
 │   ├── make_workflow_diagram.py         # 报告技术路线图
-│   └── build_project_report.py          # 生成 Word 项目报告
+│   ├── build_project_report.py          # 生成 Word 项目报告
+│   └── deploy_connectcloud.R            # 重新部署 Shiny 应用
 ├── docs/
 │   ├── UrbanDroughtR_项目报告.docx      # 完整项目报告（Word）
 │   ├── UrbanDroughtR_项目报告.pdf       # 完整项目报告（PDF）
@@ -125,6 +129,18 @@ shiny::runApp(".")
 ```
 
 界面支持选择站点、SPI 时间尺度（3/6/12 个月）、图形样式，并显示等级频率表和当前 SPI 的 CSV 下载。
+
+### 3.5 在线应用与重新部署
+
+公开应用地址：[https://01a2b25a-5639-c029-33f0-8551156b49a9.share.connect.posit.cloud/](https://01a2b25a-5639-c029-33f0-8551156b49a9.share.connect.posit.cloud/)
+
+应用已部署到 Posit Connect Cloud，当前为手动发布。本机授权过一次 Connect Cloud 账号后，可在项目根目录重新部署：
+
+```powershell
+Rscript scripts/deploy_connectcloud.R
+```
+
+首次部署或更换机器时，先运行 `rsconnect::connectCloudUser()` 完成浏览器授权。
 
 ---
 

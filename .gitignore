@@ -11,3 +11,4 @@ __pycache__/
 *.pyc
 .qa-libs/
 .dsh-office-*/
+rsconnect/
