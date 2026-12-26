@@ -1,0 +1,3 @@
+"city_zone","n_cells","n_months","start_date","end_date","missing_pct","mean_precip"
+"surrounding",1617,360,1991-01-01,2020-12-01,0.08,113.520964728419
+"urban",64,360,1991-01-01,2020-12-01,0.1,95.4364323314451

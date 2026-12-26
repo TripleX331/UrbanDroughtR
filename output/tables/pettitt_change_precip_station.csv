@@ -1,0 +1,5 @@
+"station","lon","lat","city_zone","site_type","n","n_missing","K","p_value","change_index","change_time","pre_mean","post_mean","direction","significant"
+"CITY_01",117.02,32.01,"urban","urban",29,0,76,0.506386193175296,8,1999,1145.5625,894.466666666667,"decreasing",FALSE
+"RURAL_01",116.42,31.58,"surrounding","rural",30,0,54,1,26,2016,1344.38076923077,1470.6,"increasing",FALSE
+"RURAL_02",117.58,31.47,"surrounding","rural",29,0,150,0.00948896524311965,16,2006,1261.4375,850.369230769231,"decreasing",TRUE
+"SUBURB_01",117.4,32.12,"surrounding","suburban",29,0,102,0.168461135860251,8,1998,1510.0375,1138.42380952381,"decreasing",FALSE

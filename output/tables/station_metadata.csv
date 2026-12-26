@@ -1,0 +1,5 @@
+"station","lon","lat","city_zone","site_type"
+"CITY_01",117.02,32.01,"urban","urban"
+"RURAL_01",116.42,31.58,"surrounding","rural"
+"RURAL_02",117.58,31.47,"surrounding","rural"
+"SUBURB_01",117.4,32.12,"surrounding","suburban"

@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+*.Rcheck/
+*.tar.gz
+
+__pycache__/
+*.pyc
+.qa-libs/
+.dsh-office-*/
